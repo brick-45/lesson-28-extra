@@ -1,0 +1,148 @@
+header > .container{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 32px;
+    height: 54px;
+    padding: 6px 32px;
+}
+
+header{
+    background-color: black;
+}
+
+.nav-text{
+    color: white;
+    text-decoration: none;
+    transition-property: color;
+    transition-duration: 0.2s;
+    transform: translateX(100px, 200px);
+}
+
+.nav-text:hover{
+    text-decoration: underline;
+    color: rgb(101, 165, 255);
+}
+
+
+
+.hero > .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 54px 12px;
+    gap: 12px;
+}
+
+button{
+    padding: 12px 46px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(101, 165, 255);
+    color: white;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transform: scale(1);
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+
+
+
+
+.block2{
+    background-color: rgb(228, 228, 228);
+}
+
+.block2 > .container{
+    height: 600px;
+}
+
+.cards-design{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding: 54px 32px;
+}
+
+.card{
+    height: 46px;
+    width: 146px;
+    border-radius: 5px;
+    position: relative;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transform: translate(0px, 0px);
+    box-shadow: none;
+}
+
+.card:hover{
+    transform: translate(0px, -12px);
+    box-shadow: 0px 5px 5px rgb(196, 196, 196);
+}
+
+.cards-overflow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding: 54px 32px;
+}
+
+.box-overflow{
+    background-color: rgb(182, 182, 182);
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.overflow{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transform: translate(0px, -305px);
+    transition-property: transform;
+    transition-duration: 0.3s;
+}
+
+.box-overflow:hover .overflow{
+    transform: translate(0px, 0px);
+}
+
+footer > .container{
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding-top: 12px;
+}
+
+footer{
+    background-color: black;
+    height: 54px;
+}
+
+i{
+    color: white;
+    transition-property: transform;
+    transition-duration: 0.2s;
+}
+
+i:hover{
+    transform: rotate(20deg);
+}
